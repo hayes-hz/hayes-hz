@@ -1,5 +1,7 @@
 # hayes
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 软件工程本科在读，方向 C++ 后端。这里放课程设计与日常小工具。
 
 ## 项目
